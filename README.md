@@ -41,11 +41,11 @@ pip install numpy pygame
 **Project Structure**
 
 ```
-main.py                  # draws the window and draws everything. 
-camera.py                # stores the position of the camera as well as its movement and rotation controls. Holds the camera transform.
-matrix_functions.py      # helper class containing transformation matrices.
-object_3d.py             # applies all the matrix transformations and handles the cube visuals. Does the perspective divide and handles the out of bounds visuals.
-projection.py            # Holds the projection transform and screen transform.
+main.py                  draws the window and draws everything. 
+camera.py                stores the position of the camera as well as its movement and rotation controls. Holds the camera transform.
+matrix_functions.py      helper class containing transformation matrices.
+object_3d.py             applies all the matrix transformations and handles the cube visuals. Does the perspective divide and handles the out of bounds visuals.
+projection.py            Holds the projection transform and screen transform.
 ```
 
 **Current Status and Issues**
