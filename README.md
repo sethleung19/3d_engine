@@ -1,7 +1,9 @@
 **3D Engine from Scratch in Python**
 
 I've been self studying Linear Algebra (a course I have to take next semester) and wanted to try an applied project using what I learned. Also wanted to learn more about NumPy and freshen up on my PyGame skills.
+
 Project Level: Beginner/Intermediate
+
 Description: This project is a lightweight Python software renderer that demonstrates 3D to 2D graphics pipeline—world/camera transforms, perspective divide, Normalized Display Coordinates to screen mapping, and Pygame wireframe rendering. It displays a simple cube and allows the user to move around the world and rotate the camera.
 
 **Features**
